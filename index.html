@@ -1,0 +1,179 @@
+<!-- ... existing code ... -->
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--live-deep);
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            min-height: 100vh;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        /* 2. ATMOSFERA E FÍSICA */
+        .slide-container {
+            width: 100%;
+            min-height: 100vh;
+            height: auto;
+            background: transparent;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            border: none;
+            border-bottom: 1px solid var(--border-subtle);
+            border-radius: 0;
+            box-shadow: none;
+            position: relative;
+            padding: 100px 5%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            transition: none;
+        }
+
+        .slide-container:hover {
+            border-color: var(--border-subtle);
+            box-shadow: none;
+        }
+
+        /* Logo Oficial */
+        .brand-logo {
+            display: none;
+        }
+
+        .global-logo {
+            position: fixed;
+            top: 30px;
+            right: 40px;
+            height: 35px;
+            opacity: 0.9;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+
+        /* Footer Obrigatório */
+        .live-footer {
+            display: none;
+        }
+        
+        .global-footer {
+            width: 100%;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #94a3b8;
+            background: rgba(6, 25, 42, 0.95);
+            border-top: 1px solid var(--border-subtle);
+            z-index: 10;
+        }
+        
+        .global-footer a {
+            color: var(--live-accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: text-shadow 0.3s ease;
+        }
+
+        .global-footer a:hover {
+            text-shadow: 0 0 8px var(--live-accent);
+        }
+
+        /* 3. TIPOGRAFIA CINÉTICA */
+        h1, h2, h3, h4 {
+<!-- ... existing code ... -->
+        p { margin-bottom: 15px; }
+
+        .content-area {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* 4. LAYOUTS ESPECÍFICOS */
+        
+        /* Title Slide */
+<!-- ... existing code ... -->
+        /* Table */
+        .styled-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+<!-- ... existing code ... -->
+        .styled-table tr:hover td {
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        /* Bleed Layout */
+        .slide-container.bleed-image-layout {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            padding: 0;
+            align-items: stretch;
+            gap: 0;
+        }
+        .bleed-content-container {
+            padding: 100px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+            box-sizing: border-box;
+            position: relative;
+        }
+        .slide-container.bleed-image-layout .image-container {
+            height: 100%;
+            min-height: 100vh;
+            width: 100%;
+            overflow: hidden;
+            border-left: 1px solid var(--border-subtle);
+            border-radius: 0;
+        }
+        .slide-container.bleed-image-layout img.bleed-image-side {
+            height: 100%;
+            min-height: 100vh;
+            width: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Styled Bullet Points */
+        .strategic-list {
+<!-- ... existing code ... -->
+    </style>
+</head>
+<body>
+
+<!-- Global Logo Fixa -->
+<img src="https://raw.githubusercontent.com/Clebito2/ConsultoriaLive/main/Logo%20live%20oficial-21.png" alt="Live Consultoria" class="global-logo">
+
+<!-- Slide 1: Title_Slide -->
+<div class="slide-container" id="slide1">
+<!-- ... existing code ... -->
+    <div class="live-footer" style="text-align: center; width: 100%; right: 0;">
+        ₢ Data Analysis & Strategy Powered by <a href="mailto:cleberdonato@ecossistemalive.com.br">Cléber Donato</a>.
+    </div>
+</div>
+
+<!-- Rodapé Único Global -->
+<div class="global-footer">
+    ₢ Data Analysis & Strategy Powered by <a href="mailto:cleberdonato@ecossistemalive.com.br">Cléber Donato</a>.
+</div>
+
+</body>
+</html>
